@@ -71,7 +71,7 @@ Apresenta dispositivos, atividade, grupos, regras, diagnósticos e estado do pro
 2. A estação envia a requisição por meio da configuração de proxy adotada.
 3. O Server identifica a estação e consulta as políticas aplicáveis.
 4. A solicitação é liberada ou bloqueada.
-5. O resultado operacional aparece no painel e pode ser persistido conforme a configuração.
+5. O resultado operacional aparece no painel e pode ser persistido conforme a configuração. O padrão guarda somente domínios bloqueados; caminho, parâmetros e fragmentos não são mantidos.
 
 Uma pesquisa, uma avaliação e um momento livre podem usar políticas diferentes. A troca de contexto não exige reinstalar os Clients.
 
@@ -93,13 +93,15 @@ O plano Free permite até **5 dispositivos**. Uma licença válida amplia o limi
 
 O documento comercial é assinado fora da escola e verificado pelo Server usando somente chave pública. O estado válido permanece em cache local. Se a API comercial ficar temporariamente indisponível, startup, proxy e heartbeat continuam operando conforme o estado já validado.
 
+O plano Free é intrínseco. Um Trial aprovado é emitido para o Server informado e retirado por uma solicitação autenticada. Nas assinaturas comerciais, a licença só é emitida ou renovada depois que o backend confirma o estado financeiro diretamente no Mercado Pago.
+
 Nenhuma chave privada de licenciamento faz parte do produto distribuído.
 
 ## 6. Implantação responsável
 {: #implantacao }
 
 - reserve uma máquina Windows adequada para o Server;
-- restrinja painel, portas e banco à rede autorizada;
+- use o painel local em `https://localhost:5443` e restrinja portas e banco à rede autorizada;
 - proteja credenciais, certificados e backups;
 - teste regras antes de aplicá-las a toda a escola;
 - documente finalidade, retenção e responsáveis pelo uso dos registros;

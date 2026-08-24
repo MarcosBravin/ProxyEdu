@@ -9,7 +9,7 @@ eyebrow: DISTRIBUIÇÃO OFICIAL / CANAL STABLE
 intro: Encontre o instalador, os pacotes de atualização e as evidências de integridade em uma única página.
 meta_title: Versão atual
 meta:
-  - v2026.2.1.0
+  - v2026.2.4.1
   - Publicada em 19 de agosto de 2026
   - Canal Stable
 toc:
@@ -28,16 +28,16 @@ toc:
 <div class="release-dashboard" id="versao-atual">
   <div class="release-dashboard-main">
     <span class="release-channel">STABLE · SEGURANÇA E EVOLUÇÃO COMERCIAL</span>
-    <h2 id="release-version">v2026.2.1.0</h2>
-    <p id="release-summary">Instalação administrativa segura, proteção de credenciais, entitlements comerciais, transferência de licenças e atualização funcional do Server.</p>
+    <h2 id="release-version">v2026.2.4.1</h2>
+    <p id="release-summary">Atualização de manutenção, segurança e estabilidade do painel, preservando a compatibilidade com instalações existentes.</p>
     <div class="release-actions">
-      <a id="release-setup" class="primary-action" href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.1.0/ProxyEdu-Setup-v2026.2.1.0.exe">Baixar instalador</a>
-      <a id="release-github" class="secondary-action on-dark" href="https://github.com/MarcosBravin/ProxyEdu/releases/tag/v2026.2.1.0">Ver no GitHub ↗</a>
+      <a id="release-setup" class="primary-action" href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.4.1/ProxyEdu-Setup-v2026.2.4.1.exe">Baixar instalador</a>
+      <a id="release-github" class="secondary-action on-dark" href="https://github.com/MarcosBravin/ProxyEdu/releases/tag/v2026.2.4.1">Ver no GitHub ↗</a>
     </div>
     <p class="api-note" id="release-api-status" aria-live="polite">Consultando a release oficial no GitHub…</p>
   </div>
   <div class="release-metrics" aria-label="Evidências da versão">
-    <div><strong id="release-test-count">203</strong><span>testes aprovados</span></div>
+    <div><strong id="release-test-count">409</strong><span>testes aprovados</span></div>
     <div><strong id="release-asset-count">6</strong><span>artefatos oficiais</span></div>
     <div><strong id="release-failure-count">0</strong><span>falhas ou testes ignorados</span></div>
   </div>
@@ -49,10 +49,10 @@ toc:
 Use o instalador para uma instalação completa. Os pacotes separados atendem ao AutoUpdate e a cenários administrativos específicos.
 
 <div class="release-download-grid" id="release-assets" aria-live="polite">
-  <a href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.1.0/ProxyEdu-Setup-v2026.2.1.0.exe"><strong>Instalador Windows</strong><span>ProxyEdu-Setup-v2026.2.1.0.exe · 61,2 MB</span></a>
-  <a href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.1.0/ProxyEdu.Client-v2026.2.1.0.zip"><strong>ProxyEdu Client</strong><span>ProxyEdu.Client-v2026.2.1.0.zip · 63,7 MB</span></a>
-  <a href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.1.0/ProxyEdu.Server-v2026.2.1.0.zip"><strong>ProxyEdu Server</strong><span>ProxyEdu.Server-v2026.2.1.0.zip · 54,2 MB</span></a>
-  <a href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.1.0/update-manifest.json"><strong>Manifesto</strong><span>update-manifest.json · 1,1 KB</span></a>
+  <a href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.4.1/ProxyEdu-Setup-v2026.2.4.1.exe"><strong>Instalador Windows</strong><span>ProxyEdu-Setup-v2026.2.4.1.exe · 60,4 MB</span></a>
+  <a href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.4.1/ProxyEdu.Client-v2026.2.4.1.zip"><strong>ProxyEdu Client</strong><span>ProxyEdu.Client-v2026.2.4.1.zip · 65,1 MB</span></a>
+  <a href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.4.1/ProxyEdu.Server-v2026.2.4.1.zip"><strong>ProxyEdu Server</strong><span>ProxyEdu.Server-v2026.2.4.1.zip · 51,6 MB</span></a>
+  <a href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.4.1/update-manifest.json"><strong>Manifesto</strong><span>update-manifest.json · 1,1 KB</span></a>
 </div>
 
 ## 3. Integridade — SHA-256
@@ -64,11 +64,11 @@ Compare o hash do arquivo baixado antes da instalação, especialmente quando el
   <table>
     <thead><tr><th>Artefato</th><th>SHA-256</th></tr></thead>
     <tbody id="release-hashes">
-      <tr><td><code>ProxyEdu-Setup-v2026.2.1.0.exe</code></td><td><code>98C85A9C23FC203D18551D1C97C7FFEE1DA7E80480FF79DA3827ADED0E1684BC</code></td></tr>
-      <tr><td><code>ProxyEdu.Client-v2026.2.1.0.sig</code></td><td><code>DC4614888003EC885CFEA66C5366B22775CD43CD7D05F4D9A7F7747579EA0F41</code></td></tr>
-      <tr><td><code>ProxyEdu.Client-v2026.2.1.0.zip</code></td><td><code>9356E5489A263517CC04DC96A663AF79FFC59896D99CEACC41650EA3E4BC7501</code></td></tr>
-      <tr><td><code>ProxyEdu.Server-v2026.2.1.0.sig</code></td><td><code>E90A1D2F8822517B2904086FCC07D26684456958F3FE05A81E282D4D6B7BBB57</code></td></tr>
-      <tr><td><code>ProxyEdu.Server-v2026.2.1.0.zip</code></td><td><code>B9560912820F0BB4B79EA8D2CAEAF072DC7E5C201E824A09098A192292E4A2B6</code></td></tr>
+      <tr><td><code>ProxyEdu-Setup-v2026.2.4.1.exe</code></td><td><code>E474CED98C8128B48AC9AED288EB32B01C44FBFD8D9320901D4C136150DC15AD</code></td></tr>
+      <tr><td><code>ProxyEdu.Client-v2026.2.4.1.sig</code></td><td><code>A9CE63F6F7405BCD1ECA1C7E8B91435D7178B3EE2A979755EE388EE5FBEA1BFA</code></td></tr>
+      <tr><td><code>ProxyEdu.Client-v2026.2.4.1.zip</code></td><td><code>458AC51112833F7411E211A6B037B71EDA3B260B51AD5AF1E31CD4C3F7E4CC36</code></td></tr>
+      <tr><td><code>ProxyEdu.Server-v2026.2.4.1.sig</code></td><td><code>3BCB87E2C13D390925D76C49DECB8AB721EF54384A26818E53C75686AB331FBC</code></td></tr>
+      <tr><td><code>ProxyEdu.Server-v2026.2.4.1.zip</code></td><td><code>27E4DBD8BC4A3A9FBFFB266BA85C165C934C5414D48942A52BFBE926EDD32BB1</code></td></tr>
       <tr><td><code>update-manifest.json</code></td><td><code>83F51A1FB9B250DD7035F6BCF631C7385ADA3AC7860F26DC31E99EFB3F552AD4</code></td></tr>
     </tbody>
   </table>
@@ -77,7 +77,7 @@ Compare o hash do arquivo baixado antes da instalação, especialmente quando el
 No PowerShell, calcule o hash com:
 
 ```powershell
-Get-FileHash .\ProxyEdu-Setup-v2026.2.1.0.exe -Algorithm SHA256
+Get-FileHash .\ProxyEdu-Setup-v2026.2.4.1.exe -Algorithm SHA256
 ```
 
 ## 4. Notas completas da release
@@ -86,16 +86,16 @@ Get-FileHash .\ProxyEdu-Setup-v2026.2.1.0.exe -Algorithm SHA256
 O conteúdo abaixo é substituído pela nota Markdown da release mais recente assim que a consulta oficial ao GitHub é concluída.
 
 <div id="release-notes" class="release-notes" aria-live="polite" markdown="1">
-### Destaques da v2026.2.1.0
+### Destaques da v2026.2.4.1
 
-- onboarding local seguro do primeiro administrador;
-- proteção contra retenção de credenciais no navegador;
-- entitlements comerciais e transferência segura de licenças;
-- correção da janela de atualização do ProxyEdu Server.
+- painel reorganizado para reduzir regressões em futuras mudanças;
+- proteção do navegador e tratamento consistente de falhas;
+- permissões e configurações essenciais centralizadas;
+- tema escuro corrigido na navegação lateral.
 
 ### Compatibilidade
 
-A versão é compatível com atualização direta de **2026.2.0.0**, **2026.2.0.1** e **2026.2.0.2**. Configurações, usuários, dispositivos, seats, auditoria e cache de licença existentes são preservados.
+A versão preserva usuários, regras, grupos, dispositivos, seats, licenças e configurações existentes. HTTP 5000, HTTPS 5443 e proxy 8888 mantêm a compatibilidade com os Clients atuais.
 </div>
 
 <div class="warning-box" markdown="1">

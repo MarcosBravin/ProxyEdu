@@ -6,6 +6,8 @@
   <meta name="description" content="{{ page.description | escape }}">
   <meta name="theme-color" content="#0a0c0f">
   <meta name="robots" content="index,follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src 'none'; upgrade-insecure-requests">
   <link rel="canonical" href="https://proxyedu.bravintech.com{{ page.url }}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
@@ -27,6 +29,7 @@
       <a href="/como-funciona/"{% if page.section == 'como-funciona' %} aria-current="page"{% endif %}>Como funciona</a>
       <a href="/seguranca/"{% if page.section == 'seguranca' %} aria-current="page"{% endif %}>Segurança</a>
       <a href="/releases/"{% if page.section == 'releases' %} aria-current="page"{% endif %}>Releases</a>
+      <a href="/assinar/">Assinar</a>
       <a href="/trial.html">Solicitar Trial</a>
       <a class="nav-source" href="https://github.com/MarcosBravin/ProxyEdu" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     </nav>

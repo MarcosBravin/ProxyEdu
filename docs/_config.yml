@@ -1,6 +1,9 @@
 title: ProxyEdu
 description: Controle local da internet para ambientes educacionais.
 lang: pt-BR
+url: https://proxyedu.bravintech.com
+baseurl: ""
+timezone: America/Sao_Paulo
 markdown: kramdown
 kramdown:
   input: GFM

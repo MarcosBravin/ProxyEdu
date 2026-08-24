@@ -1,3 +1,5 @@
+# O conteúdo público e seus assets podem ser rastreados.
+# Rotas antigas de compatibilidade redirecionam e usam noindex no próprio HTML.
 User-agent: *
 Allow: /
 

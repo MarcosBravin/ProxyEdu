@@ -94,7 +94,7 @@
         if (!response.ok) throw new Error(result?.message || result?.detail || 'Não foi possível enviar a solicitação agora.');
         trialForm.reset();
         status.className = 'trial-status success';
-        status.textContent = `Solicitação recebida com segurança. Protocolo ${result.requestId}. Ela será analisada antes de qualquer emissão.`;
+        status.textContent = `Solicitação recebida com segurança. Protocolo ${result.requestId}. Ela será analisada; se aprovada com o ID do Server confirmado, o Trial será emitido para essa instalação.`;
       } catch (error) {
         status.className = 'trial-status error';
         status.textContent = error.message || 'Não foi possível enviar a solicitação agora.';

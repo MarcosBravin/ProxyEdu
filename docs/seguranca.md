@@ -56,7 +56,7 @@ O ProxyEdu é instalado na infraestrutura administrada pela instituição e poss
 2. O **Server** mantém as configurações e os registros locais, coordena a comunicação e executa o proxy da rede.
 3. O **Client**, instalado nas estações autorizadas, identifica a instalação, envia seu estado operacional e aplica a política recebida do Server.
 
-O Server é executado como serviço do Windows. Na configuração padrão, o Dashboard e a API usam a porta `5000`, a descoberta local usa a porta `50505` e o proxy usa a porta `8888`. A instituição deve confirmar a configuração efetiva antes de criar regras de firewall.
+O Server é executado como serviço do Windows. Na configuração padrão, o painel administrativo usa HTTPS local na porta `5443`; o HTTP na porta `5000` permanece temporariamente para compatibilidade dos Clients, a descoberta local usa `50505` e o proxy usa `8888`. A autenticação administrativa por HTTP é aceita somente no próprio computador. A instituição deve confirmar a configuração efetiva antes de criar regras de firewall.
 
 O Client e o Server se comunicam dentro da rede definida pela instituição. O Dashboard não deve ser exposto diretamente à internet. A indisponibilidade de serviços externos não deve ser tratada como substituta da configuração local: licenciamento e atualização possuem fluxos próprios, enquanto a operação da rede depende do Server e da política instalada.
 
@@ -74,7 +74,7 @@ Esta página não afirma que conteúdo de páginas, senhas ou cookies sejam arma
 
 O Client é instalado como serviço do Windows e possui funções de proteção do serviço, monitoramento de conectividade, aplicação das configurações de proxy, heartbeat e atualização autorizada. Ele não deve ser instalado em equipamentos fora do controle da instituição.
 
-Dependendo da configuração e do fluxo utilizado, o Server pode tratar dados operacionais como nome ou identificação da estação, endereço de rede, hostname, MAC, grupo, versão do Client, estado de conexão, URL ou domínio observado, contagens de requisições, bloqueios, volume transferido e horários. Esses dados permanecem sujeitos à finalidade, ao acesso administrativo e à retenção definidos pela instituição.
+Dependendo da configuração, o Server pode tratar dados operacionais como nome ou identificação da estação, endereço de rede, hostname, MAC, grupo, versão do Client, estado de conexão, domínio observado, contagens de requisições, bloqueios, volume transferido e horários. O nível de histórico pode ser desativado, registrar somente bloqueados (padrão) ou todos os domínios. Caminhos, consultas e fragmentos da URL são descartados antes da persistência.
 
 Antes de uma distribuição ampla, faça um piloto e verifique: serviços criados, alterações de proxy, certificado local, arquivos de configuração, conexões de rede, comportamento sem o Server e remoção do Client. Não copie logs reais, certificados ou dados de estações para issues, discussões ou repositórios públicos.
 
@@ -84,8 +84,9 @@ Antes de uma distribuição ampla, faça um piloto e verifique: serviços criado
 - Clients modernos possuem identidade criptográfica e identificador persistente.
 - Nonces de autenticação têm validade curta e ajudam a impedir repetição.
 - Senhas administrativas são armazenadas por hash, não em texto simples.
-- O painel deve ser acessível somente por operadores autorizados.
-- A instalação deve substituir credenciais iniciais e limitar privilégios.
+- O painel usa sessão protegida, defesa contra requisições forjadas e autorização por função.
+- Uma instalação nova não possui credenciais padrão; o primeiro administrador só pode ser criado localmente.
+- Consultas, exportações e exclusões sensíveis produzem trilha administrativa.
 
 Mudanças de IP, MAC ou hostname não devem ser tratadas como prova suficiente de uma nova identidade.
 
@@ -96,7 +97,7 @@ O serviço privado de licenciamento é independente do ProxyEdu Server instalado
 
 A chave privada permanece exclusivamente no ambiente privado de licenciamento ou em mecanismo seguro de gestão de chaves. O ProxyEdu distribuído contém somente as chaves públicas necessárias à verificação.
 
-Licenças inválidas, adulteradas ou vinculadas a outro Server são rejeitadas com fallback seguro.
+Licenças inválidas, adulteradas ou vinculadas a outro Server são rejeitadas com fallback seguro. Trial aprovado e assinaturas comerciais usam o mesmo princípio de vínculo e verificação, enquanto webhooks e reconciliação financeira impedem que uma simples página de retorno seja tratada como prova de pagamento.
 
 ## 7. Atualizações e procedência
 {: #atualizacoes }
