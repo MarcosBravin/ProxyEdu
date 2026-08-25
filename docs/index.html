@@ -12,8 +12,8 @@
   <meta property="og:url" content="https://proxyedu.bravintech.com/">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="ProxyEdu">
-  <meta property="og:image" content="https://proxyedu.bravintech.com/assets/proxyedu-logo-horizontal-dark.png">
-  <meta property="og:image:alt" content="ProxyEdu — conexões que transformam">
+  <meta property="og:image" content="https://proxyedu.bravintech.com/assets/product-slides/visao-geral.png">
+  <meta property="og:image:alt" content="Visão geral do painel administrativo do ProxyEdu">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://proxyedu.bravintech.com/">
   <title>ProxyEdu — A internet no ritmo da aula</title>
@@ -65,12 +65,12 @@
       <div class="shell home-hero-grid">
         <div class="hero-copy">
           <p class="eyebrow light">Rede local / Windows / Distribuição oficial</p>
-          <h1 id="hero-title">A internet entra na aula.<br><em>O ruído não.</em></h1>
+          <h1 id="hero-title">A internet<br>entra na aula.<br><em>O ruído não.</em></h1>
           <p class="hero-intro">O ProxyEdu transforma a rede da escola em uma ferramenta pedagógica: o professor define o contexto, acompanha as estações e muda as regras sem interromper a aula.</p>
           <div class="actions hero-actions">
-            <a class="primary-action" id="latest-download" href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.4.1/ProxyEdu-Setup-v2026.2.4.1.exe" target="_blank" rel="noopener noreferrer">Baixar v2026.2.4.1</a>
+            <a class="primary-action" href="trial.html">Solicitar Trial</a>
+            <a class="secondary-action on-dark" id="latest-download" href="https://github.com/MarcosBravin/ProxyEdu/releases/download/v2026.2.4.1/ProxyEdu-Setup-v2026.2.4.1.exe" target="_blank" rel="noopener noreferrer">Baixar v2026.2.4.1</a>
             <a class="secondary-action on-dark" href="#produto">Entender o sistema <span aria-hidden="true">↓</span></a>
-            <a class="secondary-action on-dark" href="trial.html">Solicitar Trial</a>
           </div>
           <div class="hero-proof" aria-label="Características essenciais">
           <span>Free para até 5 dispositivos</span>
@@ -79,39 +79,20 @@
           </div>
         </div>
 
-        <div class="control-demo" role="region" aria-label="Demonstração de cenários do ProxyEdu">
-          <div class="demo-head">
-            <div><span class="live-mark" aria-hidden="true"></span><strong>DEMONSTRAÇÃO / REDE_LAB_01</strong></div>
-            <span id="demo-clock">OPERAÇÃO LOCAL</span>
+        <div class="product-slider" data-product-slider role="region" aria-roledescription="carrossel" aria-label="Telas reais do ProxyEdu">
+          <div class="product-slider-stage">
+            <img class="product-slide is-active" src="assets/product-slides/visao-geral.png" alt="Dashboard do ProxyEdu com computadores ativos, requisições, bloqueios, atividade recente e domínios acessados" width="1920" height="1080" fetchpriority="high" aria-hidden="false">
+            <img class="product-slide" src="assets/product-slides/controle-da-aula.png" alt="Monitor do ProxyEdu exibindo os computadores conectados e seus controles em tempo real" width="1920" height="1080" aria-hidden="true">
+            <img class="product-slide" src="assets/product-slides/acompanhamento.png" alt="Estatísticas do ProxyEdu com requisições, bloqueios, domínios e dados por aluno" width="1920" height="1080" aria-hidden="true">
+            <img class="product-slide" src="assets/product-slides/atualizacoes.png" alt="Atualizações do ProxyEdu com computadores autenticados, versões e estados de instalação" width="1920" height="1080" aria-hidden="true">
           </div>
-          <div class="scenario-switcher" role="tablist" aria-label="Cenário da aula">
-            <button id="scenario-tab-pesquisa" type="button" role="tab" aria-controls="scenario-panel" aria-selected="true" data-scenario="pesquisa">Pesquisa</button>
-            <button id="scenario-tab-avaliacao" type="button" role="tab" aria-controls="scenario-panel" aria-selected="false" data-scenario="avaliacao">Avaliação</button>
-            <button id="scenario-tab-livre" type="button" role="tab" aria-controls="scenario-panel" aria-selected="false" data-scenario="livre">Laboratório livre</button>
+          <div class="product-slider-dots" role="tablist" aria-label="Selecionar tela do produto">
+            <button class="is-active" type="button" role="tab" aria-selected="true" aria-label="Mostrar Dashboard" data-slide-to="0"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Mostrar Monitor em tempo real" data-slide-to="1"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Mostrar Estatísticas" data-slide-to="2"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Mostrar Atualizações" data-slide-to="3"></button>
           </div>
-          <div id="scenario-panel" role="tabpanel" aria-labelledby="scenario-tab-pesquisa" tabindex="0">
-            <div class="demo-context">
-              <span>CENÁRIO ATIVO</span>
-              <strong id="scenario-title">Pesquisa orientada</strong>
-              <p id="scenario-description">Fontes acadêmicas disponíveis; distrações suspensas durante a atividade.</p>
-            </div>
-            <div class="workstation-board" role="list" aria-label="Estado de doze estações" id="workstation-board">
-              <span class="workstation allowed" role="listitem">01</span><span class="workstation allowed" role="listitem">02</span><span class="workstation allowed" role="listitem">03</span><span class="workstation allowed" role="listitem">04</span>
-              <span class="workstation allowed" role="listitem">05</span><span class="workstation allowed" role="listitem">06</span><span class="workstation allowed" role="listitem">07</span><span class="workstation offline" role="listitem">08</span>
-              <span class="workstation allowed" role="listitem">09</span><span class="workstation blocked" role="listitem">10</span><span class="workstation allowed" role="listitem">11</span><span class="workstation offline" role="listitem">12</span>
-            </div>
-            <div class="demo-legend" aria-label="Legenda dos estados"><span class="allowed">Liberado</span><span class="blocked">Restrito</span><span class="offline">Offline</span></div>
-            <div class="policy-board">
-              <div><span>Fontes da atividade</span><strong id="policy-primary" class="policy-allow">LIBERADO</strong></div>
-              <div><span>Redes sociais</span><strong id="policy-social" class="policy-block">BLOQUEADO</strong></div>
-              <div><span>Streaming</span><strong id="policy-stream" class="policy-limit">SOB REGRA</strong></div>
-            </div>
-          </div>
-          <div class="demo-footer" aria-live="polite">
-            <span><strong id="station-online">10</strong> online</span>
-            <span><strong id="station-policy">3</strong> políticas ativas</span>
-            <span class="demo-status">Sincronizado agora</span>
-          </div>
+          <p class="sr-only" data-slider-status aria-live="polite">Tela 1 de 4: Dashboard</p>
         </div>
       </div>
       <div class="system-rail" aria-label="Componentes do sistema">

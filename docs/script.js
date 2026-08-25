@@ -41,6 +41,64 @@
     });
   }
 
+  const productSlider = document.querySelector('[data-product-slider]');
+  if (productSlider) {
+    const slides = [...productSlider.querySelectorAll('.product-slide')];
+    const dots = [...productSlider.querySelectorAll('[data-slide-to]')];
+    const status = productSlider.querySelector('[data-slider-status]');
+    const names = ['Dashboard', 'Monitor em tempo real', 'Estatísticas', 'Atualizações'];
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let currentSlide = 0;
+    let autoplayId = null;
+
+    const showSlide = (index, announce = true) => {
+      currentSlide = (index + slides.length) % slides.length;
+      slides.forEach((slide, slideIndex) => {
+        const active = slideIndex === currentSlide;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', String(!active));
+      });
+      dots.forEach((dot, dotIndex) => {
+        const active = dotIndex === currentSlide;
+        dot.classList.toggle('is-active', active);
+        dot.setAttribute('aria-selected', String(active));
+        dot.tabIndex = active ? 0 : -1;
+      });
+      if (announce && status) status.textContent = `Tela ${currentSlide + 1} de ${slides.length}: ${names[currentSlide]}`;
+    };
+
+    const stopAutoplay = () => {
+      if (autoplayId) window.clearInterval(autoplayId);
+      autoplayId = null;
+    };
+    const startAutoplay = () => {
+      stopAutoplay();
+      if (!reduceMotion && !document.hidden) autoplayId = window.setInterval(() => showSlide(currentSlide + 1, false), 5200);
+    };
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        showSlide(index);
+        startAutoplay();
+      });
+      dot.addEventListener('keydown', (event) => {
+        if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+        event.preventDefault();
+        const target = event.key === 'Home' ? 0 : event.key === 'End' ? dots.length - 1 : event.key === 'ArrowLeft' ? currentSlide - 1 : currentSlide + 1;
+        showSlide(target);
+        dots[currentSlide].focus();
+        startAutoplay();
+      });
+    });
+    productSlider.addEventListener('mouseenter', stopAutoplay);
+    productSlider.addEventListener('mouseleave', startAutoplay);
+    productSlider.addEventListener('focusin', stopAutoplay);
+    productSlider.addEventListener('focusout', startAutoplay);
+    document.addEventListener('visibilitychange', startAutoplay);
+    showSlide(0, false);
+    startAutoplay();
+  }
+
   document.querySelectorAll('.policy-table-wrap').forEach((wrapper, index) => {
     const hint = document.createElement('p');
     hint.className = 'table-scroll-hint';
