@@ -45,7 +45,7 @@ Para entender o fluxo entre Dashboard, Server e Client, o tratamento de HTTPS, o
 
 Este repositório contém:
 
-- o site institucional publicado em [`docs/`](docs/);
+- o site institucional publicado em [proxyedu.bravintech.com](https://proxyedu.bravintech.com/), mantido em um repositório privado separado;
 - documentação pública de instalação e uso;
 - políticas de privacidade, LGPD, cookies e segurança;
 - termos de uso e licença da Community Edition;
